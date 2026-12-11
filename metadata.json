@@ -1,0 +1,6 @@
+{
+  "name": "KinoFrame 4K Studio",
+  "description": "AI text-to-video studio with 4K UHD generation, multi-style presets, full-spectrum color grading, custom themes, and MP4 download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
